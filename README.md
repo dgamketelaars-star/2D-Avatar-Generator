@@ -7,7 +7,7 @@ PNG of the character and a source video; the notebook tracks the person's face f
 renders the character copying their blinks, mouth shapes, eyebrows and head movement, with the
 original audio on top. No rigging, no per-character training.
 
-It builds on [POC 2](https://github.com/dgamketelaars-star/POC-2-Face-movement-2D-THA4-MediaPipe-),
+It builds on [POC 2](https://github.com/dgamketelaars-star/poc-face-to-2d-character),
 which proved the face-to-character pipeline on a short clip, and makes it usable for real
 15–30 minute YouTube-style recordings.
 
